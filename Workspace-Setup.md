@@ -38,6 +38,9 @@ rosdep install -i --from-path src --rosdistro galactic -y
 
 Build!
 ```
+sudo apt install python3-colcon-common-extensions
+```
+```
 colcon build --symlink-install
 ```
 
