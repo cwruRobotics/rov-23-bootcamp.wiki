@@ -49,7 +49,9 @@ colcon build --symlink-install
 The `interfaces` package contains service (`srv`) and message (`msg`) files, which describe data structures that may be published (messages) or 
 sent/received as part of a service.
 
-In a new terminal, navigate to your workspace folder, then source your workspace "overlay" with:
+In a new terminal, navigate to your workspace folder by running `cd bootcamp_ws`. If you put your bootcamp_ws in some other directory, you'll need to type whatever path you chose instead of just `bootcamp_ws`.
+
+Now source your workspace "overlay" with:
 ```
 . install/setup.sh
 ```
@@ -73,7 +75,7 @@ In the same terminal where you sourced your workspace, start up the publisher:
 ros2 run pubsub talker
 ```
 
-In a new terminal, source your overlay again:
+Leave the talker running. In a new terminal, **navigate to your workspace directory** then source your overlay again:
 ```
 . install/setup.sh
 ```
@@ -87,12 +89,12 @@ You should see the talker publishing sequential numbers and the listener receivi
 ### service Package
 The `service` package contains a minimal service server and client.
 
-In the terminal where you ran the talker, run the server:
+In the terminal where you ran the talker, press `Ctrl`+`C` to stop the talker. Then run the service server:
 ```
 ros2 run service service
 ```
 
-In the terminal where you ran the listener, run the client:
+In the terminal where you ran the listener, press `Ctrl`+`C` to stop the listener. Then run the service client:
 ```
 ros2 run service client 1 2 3
 ```
@@ -100,5 +102,4 @@ ros2 run service client 1 2 3
 You should see a response from the server that sums 1, 2 & 3.
 
 ### Next Steps
-Rework the example packages to simulate a robot. Use services to request movements, and have the main node post updates of its position to a topic.
-
+Explore. Try reworking the example packages to simulate a robot. Maybe use services to request movements, and have the main node post updates of its position to a topic?
