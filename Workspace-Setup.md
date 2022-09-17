@@ -102,4 +102,5 @@ ros2 run service client 1 2 3
 You should see a response from the server that sums 1, 2 & 3.
 
 ### Next Steps
-Explore. Try reworking the example packages to simulate a robot. Maybe use services to request movements, and have the main node post updates of its position to a topic?
+Explore? Read some code?
+Then: [customize the example packages](https://github.com/cwruRobotics/rov-23-bootcamp/wiki/Customizing-Example-Packages).
