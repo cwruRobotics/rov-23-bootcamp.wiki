@@ -187,6 +187,10 @@ Modify the `display.py` file to listen on the topic `cam_stream` and use the int
 #### world
 Open the `world.py` file. Right now it's a publisher that publishes `Num`s on `topic`. Modify it to publish `Image` interfaces on `cam_stream`.
 
-Test `world.py` and `display.py` by building the world & controller packages, sourcing your overlay in two other terminals, and running the `world` and `display` nodes in those terminals. You should see messages from `world` being received by `display`.
+Test `world.py` and `display.py` by building the world & controller packages, sourcing your overlay in two other terminals, and running the `world` and `display` nodes in those terminals. You should see messages from `world` being received by `display`. You may want to look back at the **Test Renames** section for a reminder of how to run nodes.
 
-Using `service_member_function.py` as a guide, add functionality to `world` to make it act as a server for `DriveInstruction` interfaces coming in on the `run_motors` service.
+Using `service_member_function.py` as a guide, add functionality to `world.py` to make it act as a server for `DriveInstruction` interfaces coming in on the `run_motors` service. For right now, have it send a simple response & print a message.
+
+Test `world.py` and `pilot.py`.
+
+Modify `world.py` to keep track of an array for the world state.
