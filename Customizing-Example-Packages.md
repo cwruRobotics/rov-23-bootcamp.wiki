@@ -107,7 +107,7 @@ This section offers one method of changing the example packages to do the robot 
 ### Moving & Renaming
 Rename `bootcamp_bot_controller/client_member_function.py` to `bootcamp_bot_controller/pilot.py`.
 
-Move `bootcamp_bot_controller/service_member_function.py` to `bootcamp_bot_world/bootcamp_bot_world`.
+Move `bootcamp_bot_controller/service_member_function.py` to `bootcamp_bot_world/bootcamp_bot_world.py`.
 
 Rename `bootcamp_bot_world/publisher_member_function.py` to `bootcamp_bot_world/world.py`.
 
