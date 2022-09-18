@@ -111,7 +111,7 @@ Move `bootcamp_bot_controller/service_member_function.py` to `bootcamp_bot_world
 
 Rename `bootcamp_bot_world/publisher_member_function.py` to `bootcamp_bot_world/world.py`.
 
-Move `bootcamp_bot_world/subscriber_member_function.py` to `bootcamp_bot_world` and rename it to `display.py`.
+Move `bootcamp_bot_world/subscriber_member_function.py` to `bootcamp_bot_controller` and rename it to `display.py`.
 
 You should now have the following Python files:
 ```
