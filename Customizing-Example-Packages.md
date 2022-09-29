@@ -55,7 +55,7 @@ Navigate to the `interfaces` package.
 Delete `Sphere.msg` from the `msg` folder. Rename `Num.msg` to `Image.msg`. Replace its contents with
 ```
 char object
-int64 distance
+int64 dist
 ```
 [View](https://docs.ros.org/en/galactic/Concepts/About-ROS-Interfaces.html) the complete list of allowable datatypes in ROS message files.
 
@@ -111,7 +111,7 @@ Move `bootcamp_bot_controller/service_member_function.py` to `bootcamp_bot_world
 
 Rename `bootcamp_bot_world/publisher_member_function.py` to `bootcamp_bot_world/world.py`.
 
-Move `bootcamp_bot_world/subscriber_member_function.py` to `bootcamp_bot_controller` and rename it to `display.py`.
+Move `bootcamp_bot_world/subscriber_member_function.py` to `bootcamp_bot_controller/bootcamp_bot_controller` and rename it to `display.py`.
 
 You should now have the following Python files:
 ```
@@ -156,6 +156,13 @@ to
 ```
 
 ### Coding! (yay)
+#### A note on string formatting
+If you're ever confused by this style of inserting variables into strings
+```
+'Publishing: "%d"' % msg.num
+```
+check out [this guide](https://realpython.com/python-f-strings/) to Python's history with string formatting. tl;dr this is an old notation that you can replace with whatever you're most comfortable with.
+
 #### pilot
 Take a look at the `pilot.py` file. When it is executed, it runs the `main` function, which creates a `MinimalClientAsync` and sends a service request with it. This line
 ```
