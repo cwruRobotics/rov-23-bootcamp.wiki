@@ -203,8 +203,8 @@ Using `service_member_function.py` as a guide, add functionality to `world.py` t
 # Get the global executor
 # rclpy.spin() uses this under the hood & rclpy.shutdown() will shut this executor down
 global_executor = rclpy.get_global_executor()
-global_executor.add_node(cam_stream_publisher)
-global_executor.add_node(driving_server)
+global_executor.add_node(minimal_publisher)
+global_executor.add_node(minimal_service)
 global_executor.spin()
 ```
 
