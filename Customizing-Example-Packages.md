@@ -191,6 +191,8 @@ from interfaces.msg import Num
 
 Modify the `display.py` file to listen on the topic `cam_stream` and use the interface `Image`. Remember that `Image` does not have a `num` field, so you'll have to change the `listener_callback` function to print the character `object` and integer `dist` fields.
 
+Because ROS interfaces are defined with C in mind, so characters are actually represented with integers. That means ROS will expect an integer for the `object` field, even though we've declared it as a character. In Python, you can convert between a string with one character and an integer encoded in ASCII with `ord(<string here>)`, and between an integer representing an ASCII character and a string with `chr(<integer here>)`.
+
 #### world
 Open the `world.py` file. Right now it's a publisher that publishes `Num`s on `topic`. Modify it to publish `Image` interfaces on `cam_stream`.
 
