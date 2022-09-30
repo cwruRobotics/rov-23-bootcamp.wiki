@@ -198,7 +198,15 @@ Open the `world.py` file. Right now it's a publisher that publishes `Num`s on `t
 
 Test `world.py` and `display.py` by building the world & controller packages, sourcing your overlay in two other terminals, and running the `world` and `display` nodes in those terminals. You should see messages from `world` being received by `display`. You may want to look back at the **Test Renames** section for a reminder of how to run nodes.
 
-Using `service_member_function.py` as a guide, add functionality to `world.py` to make it act as a server for `DriveInstruction` interfaces coming in on the `run_motors` service. For right now, have it send a simple response & print a message.
+Using `service_member_function.py` as a guide, add functionality to `world.py` to make it act as a server for `DriveInstruction` interfaces coming in on the `run_motors` service. For right now, have it send a simple response & print a message. You'll need to spin multiple nodes at once, but because `rcply.spin()` is blocking, it won't work for that. Instead, you should use an executor:
+```
+# Get the global executor
+# rclpy.spin() uses this under the hood & rclpy.shutdown() will shut this executor down
+global_executor = rclpy.get_global_executor()
+global_executor.add_node(cam_stream_publisher)
+global_executor.add_node(driving_server)
+global_executor.spin()
+```
 
 Test `world.py` and `pilot.py`.
 
